@@ -5,8 +5,8 @@ from __future__ import annotations
 import json
 
 import data
-import report
 import main as cli
+import report
 
 
 def test_registry_nonempty():
@@ -30,6 +30,13 @@ def test_oss_has_real_license():
     for t in data.TOOLS:
         if t.open_source:
             assert t.license != "Proprietary", f"{t.name} marked OSS but Proprietary license"
+
+
+def test_source_available_is_not_proprietary():
+    agent_qa = next(t for t in data.TOOLS if t.name == "Agent QA")
+    assert not agent_qa.open_source
+    assert agent_qa.license == "FSL-1.1-ALv2"
+    assert report._source(agent_qa) == "🔃 Source-available"
 
 
 def test_report_generates_markdown():
