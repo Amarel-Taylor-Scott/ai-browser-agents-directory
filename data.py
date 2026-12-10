@@ -20,6 +20,7 @@ from enum import Enum
 
 class Category(Enum):
     agent_framework = "agent_framework"
+    browser_testing = "browser_testing"
     headless_infra = "headless_infra"
     consumer_agent = "consumer_agent"
 
@@ -27,6 +28,7 @@ class Category(Enum):
     def label(self) -> str:
         return {
             "agent_framework": "Open-Source Browser-Agent Frameworks & Tools",
+            "browser_testing": "Browser Testing Agents & Tools",
             "headless_infra": "Headless Browser Infrastructure (for agents)",
             "consumer_agent": "Consumer & Enterprise Browser Agents (products)",
         }[self.value]
@@ -75,6 +77,12 @@ TOOLS: list[Tool] = [
          "https://github.com/microsoft/playwright-mcp", True, "Apache-2.0",
          note="MCP server giving agents structured browser control via Playwright.",
          tags=("mcp", "playwright")),
+
+    # --- Browser testing agents & tools ---
+    Tool("Agent QA", "Vostride", Category.browser_testing,
+         "https://github.com/vostride/agent-qa", False, "FSL-1.1-ALv2",
+         note="Runs natural-language web and mobile application tests with execution memory.",
+         tags=("testing", "mcp", "cli", "mobile")),
 
     # --- Headless browser infrastructure (for agents) ---
     Tool("Browserbase", "Browserbase", Category.headless_infra,

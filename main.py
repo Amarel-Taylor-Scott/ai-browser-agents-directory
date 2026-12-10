@@ -54,7 +54,7 @@ def cmd_list(args: argparse.Namespace) -> int:
     if args.open_source:
         tools = [t for t in tools if t.open_source]
     if args.proprietary:
-        tools = [t for t in tools if not t.open_source]
+        tools = [t for t in tools if not t.open_source and t.license == "Proprietary"]
     _print_table(tools)
     print(f"\n{len(tools)} tool(s).")
     return 0
@@ -80,9 +80,12 @@ def cmd_categories(_: argparse.Namespace) -> int:
 
 def cmd_stats(_: argparse.Namespace) -> int:
     oss = sum(1 for t in TOOLS if t.open_source)
+    source_available = sum(1 for t in TOOLS if not t.open_source and t.license != "Proprietary")
+    proprietary = len(TOOLS) - oss - source_available
     print(f"tools:         {len(TOOLS)}")
     print(f"open-source:   {oss}")
-    print(f"proprietary:   {len(TOOLS) - oss}")
+    print(f"source-avail.: {source_available}")
+    print(f"proprietary:   {proprietary}")
     print(f"categories:    {len({t.category for t in TOOLS})}")
     return 0
 

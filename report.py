@@ -30,6 +30,8 @@ def _row(t: Tool) -> str:
 def generate() -> str:
     total = len(TOOLS)
     oss = sum(1 for t in TOOLS if t.open_source)
+    source_available = sum(1 for t in TOOLS if not t.open_source and t.license != "Proprietary")
+    proprietary = total - oss - source_available
     categories = sorted({t.category for t in TOOLS}, key=lambda c: c.label)
 
     by_cat: dict[Category, list[Tool]] = defaultdict(list)
@@ -44,8 +46,8 @@ def generate() -> str:
         _badge("tools", total, "green"),
         _badge("open%20source", oss, "brightgreen"),
         _badge("categories", len(categories), "purple"),
-        "[![CI](https://github.com/Amarel-Taylor-Scott/ai-browser-agents-directory/actions/workflows/ci.yml/badge.svg)]"
-        "(https://github.com/Amarel-Taylor-Scott/ai-browser-agents-directory/actions/workflows/ci.yml)",
+        ("[![CI](https://github.com/Amarel-Taylor-Scott/ai-browser-agents-directory/actions/workflows/ci.yml/badge.svg)]"
+         "(https://github.com/Amarel-Taylor-Scott/ai-browser-agents-directory/actions/workflows/ci.yml)"),
         "[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)",
     ]))
     out.append("")
@@ -70,7 +72,8 @@ def generate() -> str:
 
     out.append("## At a glance\n")
     out.append(f"- **{total}** tools across **{len(categories)}** categories")
-    out.append(f"- 🟢 **{oss}** open source · 🔒 **{total - oss}** proprietary / hosted\n")
+    out.append(f"- 🟢 **{oss}** open source · 🔃 **{source_available}** source-available · "
+               f"🔒 **{proprietary}** proprietary / hosted\n")
 
     out.append("## Directory\n")
     for cat in sorted(by_cat, key=lambda c: c.label):
