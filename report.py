@@ -30,6 +30,8 @@ def _row(t: Tool) -> str:
 def generate() -> str:
     total = len(TOOLS)
     oss = sum(1 for t in TOOLS if t.open_source)
+    src_avail = sum(1 for t in TOOLS if not t.open_source and t.license != "Proprietary")
+    prop = total - oss - src_avail
     categories = sorted({t.category for t in TOOLS}, key=lambda c: c.label)
 
     by_cat: dict[Category, list[Tool]] = defaultdict(list)
@@ -70,7 +72,10 @@ def generate() -> str:
 
     out.append("## At a glance\n")
     out.append(f"- **{total}** tools across **{len(categories)}** categories")
-    out.append(f"- 🟢 **{oss}** open source · 🔒 **{total - oss}** proprietary / hosted\n")
+    if src_avail:
+        out.append(f"- 🟢 **{oss}** open source · 🔃 **{src_avail}** source-available · 🔒 **{prop}** proprietary / hosted\n")
+    else:
+        out.append(f"- 🟢 **{oss}** open source · 🔒 **{prop}** proprietary / hosted\n")
 
     out.append("## Directory\n")
     for cat in sorted(by_cat, key=lambda c: c.label):
@@ -82,8 +87,11 @@ def generate() -> str:
         out.append("")
 
     out.append("## Choosing one (rules of thumb)\n")
-    out.append("- **Build your own (OSS):** browser-use (Python), Stagehand (TS), Skyvern.")
-    out.append("- **Give an MCP client browser control:** Playwright MCP.")
+    out.append("- **Build your own (OSS browser):** browser-use (Python), Stagehand (TS), Skyvern, Magentic-UI, Page Agent.")
+    out.append("- **Share a logged-in Chrome profile:** browser-harness, OpenCLI, BrowserSkill, Nanobrowser.")
+    out.append("- **Full desktop & OS computer-use (OSS):** UI-TARS Desktop, Cua, Agent S, agent-desktop, Bytebot, Freefall, OpenMausBot, OmniParser.")
+    out.append("- **Give an MCP client browser/desktop control:** Playwright MCP, Windows-MCP.")
+    out.append("- **Verify Startup-to-Finish journeys & 0-100% Analog Org Brain confidence:** org-brain-generator.")
     out.append("- **Run browsers at scale:** Browserbase, Steel, Browserless.")
     out.append("- **Off-the-shelf product:** ChatGPT Agent, Claude (Computer Use), Manus.\n")
 
@@ -97,12 +105,18 @@ def generate() -> str:
                "omit anything you can't verify.\n")
 
     out.append("## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem\n")
-    out.append("Ground browser-agent traces and extracted web evidence in continuous `0-100%` "
-               "analog confidence scoring, epistemic contention tracking, and "
-               "**`70%` (`70/100`) Default Usable Confidence** calibration:\n")
+    out.append("Ground browser-agent and desktop computer-use traces in continuous `0-100%` "
+               "analog confidence scoring, epistemic contention tracking, RFC 8785 JCS pre-click "
+               "receipts, and **`70%` (`70/100`) Default Usable Confidence** calibration:\n")
     out.append("- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)**: "
-               "MIT pure-stdlib `384-d` Hybrid Vector + SQLite FTS5 BM25 RRF Multi-Silo Analog `0-100` "
-               "Org Brain + STDIO/HTTP `/mcp/v1` MCP server (`70%` Default Usable Confidence).")
+               "MIT pure-stdlib `v0.9.0` Computer-Use Set-of-Mark & Startup-to-Finish JCS Journey Engine "
+               "+ `384-d` Hybrid Vector & SQLite FTS5 BM25 RRF Multi-Silo Analog `0-100` Org Brain "
+               "(`70%` Default Usable Confidence). "
+               "<!-- sml:allow=SML-DUP-001:ecosystem footer references catalogued open-core engine -->")
+    out.append("- **[Teleion Labs Computer-Use Onboarding & Pre-Click Verification]"
+               "(https://teleionlabs.com/computer-use)**: "
+               "Zero-API legacy app/file harvesting under read-only fenced leases, local `OS-14` PII/secret "
+               "scrubbing, and pre-click `70%` analog confidence checks.")
     out.append("- **[Interactive GitHub Portfolio Org Brain Playground]"
                "(https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/)**: "
                "Zero-install browser playground exploring continuous `0-100%` analog confidence bands.")

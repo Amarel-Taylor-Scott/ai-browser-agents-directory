@@ -47,7 +47,8 @@ When storing browser-agent web captures, DOM extraction traces, or architectural
 
 ## Ecosystem References
 
-- Open-core Multi-Silo Analog `0-100` Org Brain engine: [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)
+- Open-core Multi-Silo Analog `0-100` Org Brain engine (`v0.9.0`): [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)
+- Computer-Use onboarding & pre-click `70%` confidence checks: [Teleion Labs Computer-Use Hub](https://teleionlabs.com/computer-use)
 - Zero-install browser exploration: [GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/)
 - Live multi-silo reference graph: [Teleion Labs GitHub Org Brain](https://teleionlabs.com/examples/github-org-brain)
 - Document confidence and contention scoring: [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)
