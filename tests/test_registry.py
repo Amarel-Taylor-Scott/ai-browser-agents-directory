@@ -10,7 +10,7 @@ import main as cli
 
 
 def test_registry_nonempty():
-    # Smaller, fast-moving space — curated for accuracy, not padded.
+    # Smaller, fast-moving space - curated for accuracy, not padded.
     assert len(data.TOOLS) >= 12
 
 

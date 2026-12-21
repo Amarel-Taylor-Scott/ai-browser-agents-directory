@@ -1,4 +1,4 @@
-"""AI Browser Agents Directory — CLI.
+"""AI Browser Agents Directory - CLI.
 
 Search, filter, and export a curated registry of browser-driving AI agents, and
 regenerate the README from it.

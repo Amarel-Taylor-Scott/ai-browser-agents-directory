@@ -1,4 +1,4 @@
-"""AI Browser Agents Directory — curated registry.
+"""AI Browser Agents Directory - curated registry.
 
 A catalog of tools and products that let an AI agent **drive a web browser** to
 complete tasks: open-source browser-agent frameworks, headless-browser
@@ -7,7 +7,7 @@ browse and act on the web for you.
 
 Each entry records: name, org, category, whether it is open source, its license
 (or "Proprietary"), a short note, and a canonical link (GitHub repo for OSS,
-homepage for hosted services/products). This is a smaller, fast-moving space —
+homepage for hosted services/products). This is a smaller, fast-moving space;
 curation favors accuracy over count, and uncertain licenses/entries are omitted
 rather than guessed.
 """
@@ -45,7 +45,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public browser-agent tools/products (links only).
+# Registry - curated, public browser-agent tools/products (links only).
 # Licenses verified to best effort; uncertain ones omitted. Steel/Browserless
 # are listed as their commercial hosted products (their OSS terms vary/changed).
 # ---------------------------------------------------------------------------
@@ -75,6 +75,10 @@ TOOLS: list[Tool] = [
          "https://github.com/microsoft/playwright-mcp", True, "Apache-2.0",
          note="MCP server giving agents structured browser control via Playwright.",
          tags=("mcp", "playwright")),
+    Tool("browser-autopilot", "Amarel-Taylor-Scott", Category.agent_framework,
+         "https://github.com/Amarel-Taylor-Scott/browser-autopilot", True, "MIT",
+         note="Declarative LLM browser-automation agent with self-troubleshooting failure diagnosis, step auto-healing, and session recording.",
+         tags=("python", "playwright", "auto-healing", "automation")),
 
     # --- Headless browser infrastructure (for agents) ---
     Tool("Browserbase", "Browserbase", Category.headless_infra,
