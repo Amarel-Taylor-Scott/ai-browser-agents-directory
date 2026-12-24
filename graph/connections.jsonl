@@ -1,0 +1,33 @@
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:Amarel-Taylor-Scott/browser-autopilot", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:alibaba/page-agent", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:browser-use/browser-harness", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:browser-use/browser-use", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:browserbase/stagehand", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:bytebot-ai/bytebot", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:bytedance/ui-tars-desktop", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:cursortouch/windows-mcp", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:jackwener/opencli", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:lavague-ai/lavague", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:mediar-ai/screenpipe", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:microsoft/magentic-ui", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:microsoft/omniparser", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:microsoft/playwright-mcp", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:milind-soni/openmausbot", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:nanobrowser/nanobrowser", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:othersideai/self-operating-computer", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:simular-ai/agent-s", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:skyvern-ai/skyvern", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:tencent/browserskill", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:trycua/cua", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:vercel-labs/agent-desktop", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "to": "github:walidboulanouar/freefall", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory/data.py", "to": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory/main.py", "to": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory/report.py", "to": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-browser-agents-directory/tests", "to": "github:Amarel-Taylor-Scott/ai-browser-agents-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
